@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowRight,
   BadgePercent,
@@ -121,7 +122,7 @@ export default function Home() {
 
             <div className="relative mx-auto w-full max-w-xl">
               <div aria-hidden="true" className="absolute -inset-5 rounded-[2.5rem] bg-yellow-400/10 blur-3xl" />
-              <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-neutral-950 p-5 shadow-2xl shadow-black sm:p-7">
+              <div className="bilika-edit-panel relative overflow-hidden rounded-[2rem] border border-white/10 bg-neutral-950 p-5 shadow-2xl shadow-black sm:p-7">
                 <div className="flex items-center justify-between gap-4">
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-[0.18em] text-yellow-400">The BILIKA edit</p>
@@ -129,15 +130,18 @@ export default function Home() {
                   </div>
                   <span className="rounded-full border border-yellow-400/25 bg-yellow-400/10 px-3 py-1.5 text-xs font-semibold text-yellow-300">Fresh picks</span>
                 </div>
-                <div className="mt-6 grid grid-cols-2 gap-3">
-                  <div className="flex min-h-52 flex-col justify-between rounded-3xl border border-white/10 bg-gradient-to-br from-yellow-200/20 via-neutral-900 to-neutral-950 p-5">
-                    <span className="grid size-11 place-items-center rounded-2xl bg-yellow-400 text-black"><Headphones aria-hidden="true" className="size-5" /></span>
-                    <div><p className="text-xs uppercase tracking-wider text-neutral-400">Audio</p><p className="mt-1 font-semibold">Sound that goes</p></div>
-                  </div>
-                  <div className="mt-8 flex min-h-52 flex-col justify-between rounded-3xl border border-white/10 bg-gradient-to-br from-stone-300/15 via-neutral-900 to-neutral-950 p-5">
-                    <span className="grid size-11 place-items-center rounded-2xl border border-white/10 bg-white/5 text-yellow-200"><Watch aria-hidden="true" className="size-5" /></span>
-                    <div><p className="text-xs uppercase tracking-wider text-neutral-400">Accessories</p><p className="mt-1 font-semibold">Small daily upgrade</p></div>
-                  </div>
+                <div className="relative mt-6 aspect-[3/2] overflow-hidden rounded-3xl border border-white/10 bg-neutral-900">
+                  <Image
+                    src="/bilika-shopping-collage.jpg"
+                    alt="Colorful collage of online shopping, a laptop, payment card, and shopping bags"
+                    fill
+                    sizes="(max-width: 1024px) 90vw, 42vw"
+                    preload
+                    className="bilika-edit-image object-cover"
+                  />
+                  <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/5 to-black/10" />
+                  <span className="absolute left-4 top-4 rounded-full border border-yellow-300/30 bg-black/75 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-yellow-300">The everyday edit</span>
+                  <p className="absolute bottom-4 left-4 right-4 text-lg font-semibold tracking-tight text-white drop-shadow sm:text-xl">Good finds, ready for your day.</p>
                 </div>
                 <div className="mt-4 flex items-center justify-between rounded-2xl border border-yellow-400/20 bg-yellow-400/[0.07] px-4 py-3.5">
                   <div className="flex items-center gap-3"><BadgePercent aria-hidden="true" className="size-5 text-yellow-400" /><span className="text-sm text-neutral-200">New finds, fair prices</span></div>
